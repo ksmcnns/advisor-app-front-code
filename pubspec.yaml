@@ -1,0 +1,37 @@
+name: advisor_app
+description: "A new generation recommendation app"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations: # Bu satırı ekleyin
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.2.0
+  cupertino_icons: ^1.0.6
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uygulamanıza varlıklar (assets) eklemek için aşağıdaki satırı etkinleştirin.
+  # Görsel dosyalarınızın 'assets/images/' klasöründe olduğundan emin olun.
+  assets:
+    - assets/images/  # Bu satır, assets/images/ klasöründeki tüm görselleri dahil eder.
+    # Eğer başka asset klasörleriniz varsa, onları da buraya eklemelisiniz.
+    # Örneğin:
+    # - assets/icons/
+    # - assets/data/
